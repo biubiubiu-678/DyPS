@@ -41,3 +41,7 @@ plot/grid_map.ipynb
 * training curve of ride-hailing (2) scenario
 
 ![曲线图](training_curve.pdf)
+
+## Newcomer Guide
+
+For a structured onboarding path, see `docs/NEWCOMER_GUIDE.md`.
